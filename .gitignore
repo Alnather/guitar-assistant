@@ -1,0 +1,40 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+
+# Virtual environments
+venv/
+env/
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Session data (contains user-specific paths)
+data/sessions.json
+
+# Video files (too large for git)
+*.mp4
+*.avi
+*.mkv
+*.mov
+
+# Logs
+*.log
+
+# Environment variables
+.env
+.env.local
